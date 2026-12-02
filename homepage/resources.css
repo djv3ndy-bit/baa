@@ -172,9 +172,6 @@ h3 { margin: 0 0 0.5rem; font-size: 1.125rem; line-height: 1.3; }
 .tips ul { margin: 0; padding-inline-start: 1.15rem; }
 .tips li + li { margin-top: 0.6rem; }
 .tips li::marker { color: var(--accent); }
-.plan-note { margin: 1.25rem 0 0; color: var(--muted); }
-.plan-note strong { color: var(--ink); }
-.plan-note a { text-underline-offset: 0.15em; }
 
 footer {
   margin-top: clamp(2.25rem, 5vw, 4rem);
