@@ -9,6 +9,7 @@ const origin = 'https://www.baristajobmatch.com';
 const publicPages = new Map([
   ['index.html', '/'], ['support.html', '/support'], ['privacy.html', '/privacy'],
   ['terms.html', '/terms'], ['delete-account.html', '/delete-account'],
+  ['barista-resources.html', '/barista-resources'], ['cafe-resources.html', '/cafe-resources'],
 ]);
 const utilityPages = [
   'account-deleted', 'cafe-trial', 'checkout', 'dashboard', 'login',
